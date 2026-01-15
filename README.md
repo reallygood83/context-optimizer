@@ -5,6 +5,16 @@
 
 **Diagnose and optimize your Claude Code CLI context window usage.**
 
+## ⚡ One-Line Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/reallygood83/context-optimizer/main/install.sh | bash
+```
+
+Then restart Claude Code and run: `context-optimizer:`
+
+---
+
 [English](#english) | [한국어](#한국어)
 
 ---
@@ -101,6 +111,16 @@ context-optimizer: diagnose
 ---
 
 ## 한국어
+
+### ⚡ 원라인 설치
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/reallygood83/context-optimizer/main/install.sh | bash
+```
+
+Claude Code 재시작 후 실행: `context-optimizer:`
+
+---
 
 ### 🚀 이게 뭔가요?
 
